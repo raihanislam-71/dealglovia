@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0F1B2D" />
+    <title>DealGlovia — Compare total prices across online stores</title>
+    <meta name="description" content="DealGlovia compares total prices, including shipping, across popular online stores so you can buy from the best deal." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Red+Hat+Mono:wght@500&family=Red+Hat+Text:wght@600;700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1&icon_names=add,add_circle,admin_panel_settings,air_purifier,arrow_back,arrow_forward,calculate,category,check_circle,chevron_right,close,contrast,dark_mode,dashboard,delete,edit,error,expand_more,favorite,gpp_bad,headphones,image,inventory_2,laptop_mac,light_mode,local_shipping,menu,more_horiz,open_in_new,person,photo_camera,refresh,schedule,search,search_off,smartphone,speaker,sports_esports,stadia_controller,star,steps,sync,travel_explore,tune,tv,upload,verified,verified_user,watch,wifi_off&display=block" />
+    <script>
+      // Before the first paint, so dark mode never flashes white. See src/lib/theme.ts.
+      try {
+        var t = localStorage.getItem("dealglovia-theme");
+        if (t === "dark" || (t !== "light" && matchMedia("(prefers-color-scheme: dark)").matches)) document.documentElement.classList.add("dark");
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

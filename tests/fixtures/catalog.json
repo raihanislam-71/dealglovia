@@ -1,0 +1,2209 @@
+{
+ "categories": [
+  {
+   "id": "6f3951df-af2d-466d-8142-c6879b6b694c",
+   "parent_id": null,
+   "slug": "phones",
+   "name": "Phones",
+   "icon": "smartphone",
+   "image_url": "/images/categories/phones.webp",
+   "sort_order": 1
+  },
+  {
+   "id": "d49377ba-aca3-46e8-8553-02266f06e86b",
+   "parent_id": "6f3951df-af2d-466d-8142-c6879b6b694c",
+   "slug": "smartphones",
+   "name": "Smartphones",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 1
+  },
+  {
+   "id": "534b1d05-8e4a-45fd-82b0-08d0802ae628",
+   "parent_id": "6f3951df-af2d-466d-8142-c6879b6b694c",
+   "slug": "foldables",
+   "name": "Foldables",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 2
+  },
+  {
+   "id": "4230b412-b030-4342-8c2c-6e30fb78bdb2",
+   "parent_id": "6f3951df-af2d-466d-8142-c6879b6b694c",
+   "slug": "budget-phones",
+   "name": "Budget Phones",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 3
+  },
+  {
+   "id": "07d6e454-e2e9-4a42-8f72-e67c2bac2c50",
+   "parent_id": "6f3951df-af2d-466d-8142-c6879b6b694c",
+   "slug": "phone-accessories",
+   "name": "Phone Accessories",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 4
+  },
+  {
+   "id": "157bfec4-5fb0-4dd1-8782-27e2174809f0",
+   "parent_id": null,
+   "slug": "laptops",
+   "name": "Laptops",
+   "icon": "laptop_mac",
+   "image_url": "/images/categories/laptops.webp",
+   "sort_order": 2
+  },
+  {
+   "id": "3506fca8-ceb2-4512-861d-0fbb0901b912",
+   "parent_id": "157bfec4-5fb0-4dd1-8782-27e2174809f0",
+   "slug": "macbooks",
+   "name": "MacBooks",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 1
+  },
+  {
+   "id": "ef75f6af-8df7-4ed4-8669-3112ef5f5e78",
+   "parent_id": "157bfec4-5fb0-4dd1-8782-27e2174809f0",
+   "slug": "ultrabooks",
+   "name": "Ultrabooks",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 2
+  },
+  {
+   "id": "a2d3a223-67b6-432c-8e4c-5d68ca545b4c",
+   "parent_id": "157bfec4-5fb0-4dd1-8782-27e2174809f0",
+   "slug": "gaming-laptops",
+   "name": "Gaming Laptops",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 3
+  },
+  {
+   "id": "1525597f-2e48-41e6-812a-931738c1621c",
+   "parent_id": "157bfec4-5fb0-4dd1-8782-27e2174809f0",
+   "slug": "2-in-1",
+   "name": "2-in-1",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 4
+  },
+  {
+   "id": "6cc06b0d-e9fb-4a4d-82f6-a329a1edd717",
+   "parent_id": null,
+   "slug": "consoles",
+   "name": "Consoles",
+   "icon": "sports_esports",
+   "image_url": "/images/categories/consoles.webp",
+   "sort_order": 3
+  },
+  {
+   "id": "667af320-d7ce-42e2-82c4-ca0f61dccae5",
+   "parent_id": "6cc06b0d-e9fb-4a4d-82f6-a329a1edd717",
+   "slug": "playstation-consoles",
+   "name": "PlayStation Consoles",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 1
+  },
+  {
+   "id": "cae1cc8d-194d-4305-87c9-498e73e8ada3",
+   "parent_id": "6cc06b0d-e9fb-4a4d-82f6-a329a1edd717",
+   "slug": "xbox-consoles",
+   "name": "Xbox Consoles",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 2
+  },
+  {
+   "id": "af17726a-454f-4064-8be5-d7a354448338",
+   "parent_id": "6cc06b0d-e9fb-4a4d-82f6-a329a1edd717",
+   "slug": "nintendo-consoles",
+   "name": "Nintendo Consoles",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 3
+  },
+  {
+   "id": "ef817f22-2bbd-4f94-8a6d-32170fd23cd7",
+   "parent_id": null,
+   "slug": "tvs",
+   "name": "TVs",
+   "icon": "tv",
+   "image_url": null,
+   "sort_order": 4
+  },
+  {
+   "id": "9758321c-f05d-457b-89f1-916ab16a84a3",
+   "parent_id": "ef817f22-2bbd-4f94-8a6d-32170fd23cd7",
+   "slug": "oled-tvs",
+   "name": "OLED TVs",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 1
+  },
+  {
+   "id": "2c1429fa-4c07-4e2e-84f0-e2a99e37b302",
+   "parent_id": "ef817f22-2bbd-4f94-8a6d-32170fd23cd7",
+   "slug": "qled-tvs",
+   "name": "QLED TVs",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 2
+  },
+  {
+   "id": "a3a4b138-c324-40f9-80e6-69c2269089c0",
+   "parent_id": "ef817f22-2bbd-4f94-8a6d-32170fd23cd7",
+   "slug": "4k-tvs",
+   "name": "4K TVs",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 3
+  },
+  {
+   "id": "14482b37-c698-4e25-84f0-8bee72f24d00",
+   "parent_id": null,
+   "slug": "headphones",
+   "name": "Headphones & Audio",
+   "icon": "headphones",
+   "image_url": "/images/categories/headphones.webp",
+   "sort_order": 5
+  },
+  {
+   "id": "29cd5ab4-23a9-4e9d-84fa-2393f66e36c5",
+   "parent_id": "14482b37-c698-4e25-84f0-8bee72f24d00",
+   "slug": "over-ear",
+   "name": "Over-ear",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 1
+  },
+  {
+   "id": "d4709e15-9556-41d6-889c-b8063cd84300",
+   "parent_id": "14482b37-c698-4e25-84f0-8bee72f24d00",
+   "slug": "earbuds",
+   "name": "Earbuds",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 2
+  },
+  {
+   "id": "863be7c1-8226-4b34-8d21-d9fcb2f18125",
+   "parent_id": "14482b37-c698-4e25-84f0-8bee72f24d00",
+   "slug": "studio",
+   "name": "Studio",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 3
+  },
+  {
+   "id": "2cd09ffe-d6d2-41e7-8f42-7b8cae2d52b8",
+   "parent_id": null,
+   "slug": "smartwatches",
+   "name": "Smartwatches",
+   "icon": "watch",
+   "image_url": "/images/categories/smartwatches.webp",
+   "sort_order": 6
+  },
+  {
+   "id": "16d4faf3-2446-4feb-8159-7a886d0ae883",
+   "parent_id": "2cd09ffe-d6d2-41e7-8f42-7b8cae2d52b8",
+   "slug": "smart-watches",
+   "name": "Smart Watches",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 1
+  },
+  {
+   "id": "ce9fed05-1dbc-4b1b-8787-a7a76a950400",
+   "parent_id": "2cd09ffe-d6d2-41e7-8f42-7b8cae2d52b8",
+   "slug": "fitness-trackers",
+   "name": "Fitness Trackers",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 2
+  },
+  {
+   "id": "06e1e363-47ac-4351-84f7-525af53edd8c",
+   "parent_id": "2cd09ffe-d6d2-41e7-8f42-7b8cae2d52b8",
+   "slug": "gps-watches",
+   "name": "GPS Watches",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 3
+  },
+  {
+   "id": "06535b95-55f7-4953-8abf-f26ae8dad8f3",
+   "parent_id": null,
+   "slug": "cameras",
+   "name": "Cameras",
+   "icon": "photo_camera",
+   "image_url": null,
+   "sort_order": 7
+  },
+  {
+   "id": "9a21454e-865e-4463-846a-6e5e0c860e80",
+   "parent_id": "06535b95-55f7-4953-8abf-f26ae8dad8f3",
+   "slug": "action-cameras",
+   "name": "Action Cameras",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 1
+  },
+  {
+   "id": "3b6d51e2-8e97-419b-89e6-1e1683b4451e",
+   "parent_id": "06535b95-55f7-4953-8abf-f26ae8dad8f3",
+   "slug": "mirrorless-cameras",
+   "name": "Mirrorless Cameras",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 2
+  },
+  {
+   "id": "030ef51a-4b9c-42ed-8369-bde5101b0551",
+   "parent_id": null,
+   "slug": "home-appliances",
+   "name": "Home Appliances",
+   "icon": "air_purifier",
+   "image_url": "/images/categories/home-appliances.webp",
+   "sort_order": 8
+  },
+  {
+   "id": "ab986149-783e-466c-8ad1-14d692ef9574",
+   "parent_id": "030ef51a-4b9c-42ed-8369-bde5101b0551",
+   "slug": "air-purifiers",
+   "name": "Air Purifiers",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 1
+  },
+  {
+   "id": "3e04cbaf-c974-43d4-8e1b-6623a14eb5d3",
+   "parent_id": "030ef51a-4b9c-42ed-8369-bde5101b0551",
+   "slug": "robot-vacuums",
+   "name": "Robot Vacuums",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 2
+  },
+  {
+   "id": "2cfc1a04-c12a-4ee7-8720-8c3d922239a0",
+   "parent_id": null,
+   "slug": "gaming",
+   "name": "Gaming",
+   "icon": "stadia_controller",
+   "image_url": "/images/categories/gaming.webp",
+   "sort_order": 9
+  },
+  {
+   "id": "73f690aa-e1ff-4c86-8858-9fd6987d7985",
+   "parent_id": "2cfc1a04-c12a-4ee7-8720-8c3d922239a0",
+   "slug": "gaming-headsets",
+   "name": "Gaming Headsets",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 1
+  },
+  {
+   "id": "2de851d2-e520-409e-8b70-0bbf91e45ae8",
+   "parent_id": "2cfc1a04-c12a-4ee7-8720-8c3d922239a0",
+   "slug": "pc-gaming",
+   "name": "PC Gaming",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 2
+  },
+  {
+   "id": "dfea0f7d-23d5-4517-898b-687e39f8f41e",
+   "parent_id": null,
+   "slug": "sneakers",
+   "name": "Sneakers",
+   "icon": "steps",
+   "image_url": "/images/categories/sneakers.webp",
+   "sort_order": 10
+  },
+  {
+   "id": "f2a408c6-d6aa-4504-8a2b-d8154d4064cf",
+   "parent_id": "dfea0f7d-23d5-4517-898b-687e39f8f41e",
+   "slug": "running",
+   "name": "Running",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 1
+  },
+  {
+   "id": "8f2b6714-6453-4656-88d9-293763a4caa0",
+   "parent_id": "dfea0f7d-23d5-4517-898b-687e39f8f41e",
+   "slug": "lifestyle",
+   "name": "Lifestyle",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 2
+  },
+  {
+   "id": "a30a4808-84be-484c-8598-a0dc10632d4e",
+   "parent_id": "dfea0f7d-23d5-4517-898b-687e39f8f41e",
+   "slug": "training",
+   "name": "Training",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 3
+  },
+  {
+   "id": "c9e9cf5e-86e6-4dd9-8b7c-f26d5e5fc5df",
+   "parent_id": null,
+   "slug": "home-tech",
+   "name": "Home Tech",
+   "icon": "speaker",
+   "image_url": null,
+   "sort_order": 11
+  },
+  {
+   "id": "5856f58f-096d-4cac-8092-72e49fa747c1",
+   "parent_id": "c9e9cf5e-86e6-4dd9-8b7c-f26d5e5fc5df",
+   "slug": "smart-speakers",
+   "name": "Smart Speakers",
+   "icon": "category",
+   "image_url": null,
+   "sort_order": 1
+  }
+ ],
+ "brands": [
+  {
+   "id": "29745696-e398-471e-805b-6627a777e1d8",
+   "slug": "asus",
+   "name": "ASUS"
+  },
+  {
+   "id": "8e68f565-814f-459c-84a1-d4ec7de4dcb0",
+   "slug": "adidas",
+   "name": "Adidas"
+  },
+  {
+   "id": "a2f22ebb-7d99-4162-8336-b20176d13c41",
+   "slug": "apple",
+   "name": "Apple"
+  },
+  {
+   "id": "efb9cfe3-574f-49ea-88da-576c7163c101",
+   "slug": "bose",
+   "name": "Bose"
+  },
+  {
+   "id": "bbff4ac1-931c-4593-86cd-82b4b5dee2f1",
+   "slug": "dell",
+   "name": "Dell"
+  },
+  {
+   "id": "2958d1ae-e8f6-4e19-80e2-255dbd25e2b0",
+   "slug": "dyson",
+   "name": "Dyson"
+  },
+  {
+   "id": "7c79ae6e-10dc-43ec-82b2-c62b9312b7e3",
+   "slug": "garmin",
+   "name": "Garmin"
+  },
+  {
+   "id": "bc2c6625-7de2-4c06-8a6e-84e6dd5087bc",
+   "slug": "gopro",
+   "name": "GoPro"
+  },
+  {
+   "id": "fed386f4-e9e2-46c6-8933-f4106bb556d2",
+   "slug": "google",
+   "name": "Google"
+  },
+  {
+   "id": "e5cc684d-b879-4fd4-8991-e0f039b89789",
+   "slug": "hp",
+   "name": "HP"
+  },
+  {
+   "id": "cd40d27b-c162-4ce2-8833-f8d3ab344717",
+   "slug": "hyperx",
+   "name": "HyperX"
+  },
+  {
+   "id": "20854c84-1fc9-49ac-8957-b80431a12e66",
+   "slug": "lg",
+   "name": "LG"
+  },
+  {
+   "id": "473631cf-60f3-4cd4-8efc-bcdf9772d3dc",
+   "slug": "lenovo",
+   "name": "Lenovo"
+  },
+  {
+   "id": "1ddf44f4-e841-417b-8d82-0b6714e6bfb8",
+   "slug": "nike",
+   "name": "Nike"
+  },
+  {
+   "id": "03c90e74-143f-43be-86dd-8a0ea9192174",
+   "slug": "nintendo",
+   "name": "Nintendo"
+  },
+  {
+   "id": "d1ad2e0e-8425-49b2-886d-fa02409f7ec2",
+   "slug": "philips",
+   "name": "Philips"
+  },
+  {
+   "id": "5930339b-4379-49ce-85b4-33c40e1b4aae",
+   "slug": "playstation",
+   "name": "PlayStation"
+  },
+  {
+   "id": "13d0bcd8-7c9c-4a21-8180-5e6624b26d81",
+   "slug": "samsung",
+   "name": "Samsung"
+  },
+  {
+   "id": "e7cd3201-b438-4ce1-8b9a-9ad329b0111b",
+   "slug": "sony",
+   "name": "Sony"
+  },
+  {
+   "id": "66f558a6-22ba-4fd5-8134-41161637a61c",
+   "slug": "xbox",
+   "name": "Xbox"
+  }
+ ],
+ "sections": [
+  {
+   "id": "best-sellers",
+   "title": "Best Sellers",
+   "badge_type": "text",
+   "badge_text": "Best Seller",
+   "max_price": null,
+   "sort_order": 1
+  },
+  {
+   "id": "best-deals",
+   "title": "Best Deals",
+   "badge_type": "discount",
+   "badge_text": null,
+   "max_price": null,
+   "sort_order": 2
+  },
+  {
+   "id": "top-rated",
+   "title": "Best Products / Top Rated",
+   "badge_type": "rating",
+   "badge_text": null,
+   "max_price": null,
+   "sort_order": 3
+  },
+  {
+   "id": "best-for-gamers",
+   "title": "Best for Gamers",
+   "badge_type": "text",
+   "badge_text": "For Gamers",
+   "max_price": null,
+   "sort_order": 4
+  },
+  {
+   "id": "trending-now",
+   "title": "Trending Now",
+   "badge_type": "text",
+   "badge_text": "Trending",
+   "max_price": null,
+   "sort_order": 5
+  },
+  {
+   "id": "best-under-100",
+   "title": "Best Under $100",
+   "badge_type": "text",
+   "badge_text": "Under $100",
+   "max_price": 100,
+   "sort_order": 6
+  },
+  {
+   "id": "editors-picks",
+   "title": "Editor's Picks",
+   "badge_type": "text",
+   "badge_text": "Editor's Pick",
+   "max_price": null,
+   "sort_order": 7
+  }
+ ],
+ "products": [
+  {
+   "id": "8ca5e73f-562f-499f-8540-6b38e08cfd82",
+   "slug": "sony-wh1000xm5",
+   "title": "Sony WH-1000XM5 Wireless Headphones",
+   "description": "Industry-leading ANC with 8 microphones, 30-hour battery life, multipoint Bluetooth, and lightweight comfort.",
+   "highlights": [
+    "Auto NC Optimizer adapts to your environment",
+    "30 hours battery + 3 min quick charge for 3 hrs",
+    "Multipoint connection across 2 Bluetooth devices"
+   ],
+   "category_id": "14482b37-c698-4e25-84f0-8bee72f24d00",
+   "subcategory_id": "29cd5ab4-23a9-4e9d-84fa-2393f66e36c5",
+   "brand_id": "e7cd3201-b438-4ce1-8b9a-9ad329b0111b",
+   "images": [
+    {
+     "url": "/images/products/sony-wh1000xm5.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/sony-wh1000xm5-2.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.9,
+   "review_count": 1420,
+   "list_price": 341.45,
+   "status": "published",
+   "published_at": "2026-12-25T19:00:00.000Z",
+   "created_at": "2026-12-25T19:00:00.000Z",
+   "updated_at": "2026-12-25T19:00:00.000Z",
+   "offers": [
+    {
+     "id": "23d23619-51ab-4d89-81dc-7283930e142f",
+     "retailer": "Best Buy",
+     "price": 279.99,
+     "shipping": 0,
+     "total": 279.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Sony%20WH-1000XM5%20Wireless%20Headphones",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "65ef5aac-3dba-4178-8cf4-6b74ff3aeb00",
+     "retailer": "Amazon",
+     "price": 289,
+     "shipping": 0,
+     "total": 289,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Sony%20WH-1000XM5%20Wireless%20Headphones",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "1089bf79-943c-46c2-862f-de709a2af310",
+     "retailer": "Walmart",
+     "price": 284.95,
+     "shipping": 5.99,
+     "total": 290.94,
+     "stock": "in_stock",
+     "delivery": "2-3 days",
+     "affiliate_url": "https://www.walmart.com/search?q=Sony%20WH-1000XM5%20Wireless%20Headphones",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "67645c93-889a-477e-86da-53a8148d34d7",
+     "retailer": "Target",
+     "price": 299.99,
+     "shipping": 0,
+     "total": 299.99,
+     "stock": "low_stock",
+     "delivery": "Pickup today",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Sony%20WH-1000XM5%20Wireless%20Headphones",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-sellers",
+     "position": 2
+    },
+    {
+     "section_id": "best-deals",
+     "position": 3
+    },
+    {
+     "section_id": "top-rated",
+     "position": 1
+    },
+    {
+     "section_id": "best-for-gamers",
+     "position": 8
+    },
+    {
+     "section_id": "editors-picks",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "id": "91b867ee-195b-4653-85e5-283d7d4629bf",
+   "slug": "ps5-console",
+   "title": "PlayStation 5 Console",
+   "description": "PlayStation 5 with ultra-fast SSD, ray tracing and the DualSense wireless controller.",
+   "highlights": [
+    "1TB custom SSD with near-instant load times",
+    "4K-TV gaming up to 120fps & Ray Tracing",
+    "Includes DualSense wireless controller"
+   ],
+   "category_id": "6cc06b0d-e9fb-4a4d-82f6-a329a1edd717",
+   "subcategory_id": "667af320-d7ce-42e2-82c4-ca0f61dccae5",
+   "brand_id": "5930339b-4379-49ce-85b4-33c40e1b4aae",
+   "images": [
+    {
+     "url": "/images/products/ps5-console.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/ps5-console-2.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/ps5-console-3.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.9,
+   "review_count": 95,
+   "list_price": 568.17,
+   "status": "published",
+   "published_at": "2026-12-26T04:00:00.000Z",
+   "created_at": "2026-12-26T04:00:00.000Z",
+   "updated_at": "2026-12-26T04:00:00.000Z",
+   "offers": [
+    {
+     "id": "4d8fd555-9b54-4a53-834c-4129a8f90797",
+     "retailer": "Amazon",
+     "price": 499.99,
+     "shipping": 0,
+     "total": 499.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=PlayStation%205%20Console",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "6af9b5e1-2cbd-455d-8f2e-95eb3e93adfb",
+     "retailer": "Walmart",
+     "price": 652.9,
+     "shipping": 5.99,
+     "total": 658.89,
+     "stock": "in_stock",
+     "delivery": "2-3 days",
+     "affiliate_url": "https://www.walmart.com/search?q=PlayStation%205%20Console",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "1664b57c-7695-42e9-81aa-2f34f621f3b1",
+     "retailer": "eBay",
+     "price": 759.99,
+     "shipping": 14.99,
+     "total": 774.98,
+     "stock": "in_stock",
+     "delivery": "3-5 days",
+     "affiliate_url": "https://www.ebay.com/sch/i.html?_nkw=PlayStation%205%20Console",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-sellers",
+     "position": 1
+    },
+    {
+     "section_id": "top-rated",
+     "position": 5
+    },
+    {
+     "section_id": "best-for-gamers",
+     "position": 1
+    },
+    {
+     "section_id": "trending-now",
+     "position": 7
+    }
+   ]
+  },
+  {
+   "id": "80fdc41c-27cd-41fc-8431-5abe5079d761",
+   "slug": "xbox-series-x",
+   "title": "Xbox Series X 1TB Console",
+   "description": "12 teraflops of processing power, True 4K gaming, 1TB custom SSD, Quick Resume.",
+   "highlights": [
+    "4K gaming at up to 120 FPS",
+    "1TB NVMe SSD expansion support"
+   ],
+   "category_id": "6cc06b0d-e9fb-4a4d-82f6-a329a1edd717",
+   "subcategory_id": "cae1cc8d-194d-4305-87c9-498e73e8ada3",
+   "brand_id": "66f558a6-22ba-4fd5-8134-41161637a61c",
+   "images": [
+    {
+     "url": "/images/products/xbox-series-x.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/xbox-series-x-2.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/xbox-series-x-3.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.8,
+   "review_count": 1940,
+   "list_price": 498.89,
+   "status": "published",
+   "published_at": "2026-12-22T04:00:00.000Z",
+   "created_at": "2026-12-22T04:00:00.000Z",
+   "updated_at": "2026-12-22T04:00:00.000Z",
+   "offers": [
+    {
+     "id": "16493a4c-ca69-42c7-8f12-3cefcf272a9a",
+     "retailer": "Walmart",
+     "price": 449,
+     "shipping": 0,
+     "total": 449,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.walmart.com/search?q=Xbox%20Series%20X%201TB%20Console",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "e3d9fdc7-4aff-4e31-838e-cc3c2e02fd0e",
+     "retailer": "Best Buy",
+     "price": 469.99,
+     "shipping": 0,
+     "total": 469.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Xbox%20Series%20X%201TB%20Console",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "ca72597a-bf68-4657-83f2-9933078964c3",
+     "retailer": "Amazon",
+     "price": 479,
+     "shipping": 0,
+     "total": 479,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Xbox%20Series%20X%201TB%20Console",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "65498667-316d-401a-8e15-7c73a6038baf",
+     "retailer": "Target",
+     "price": 499.99,
+     "shipping": 0,
+     "total": 499.99,
+     "stock": "in_stock",
+     "delivery": "Pickup today",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Xbox%20Series%20X%201TB%20Console",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "top-rated",
+     "position": 7
+    },
+    {
+     "section_id": "best-for-gamers",
+     "position": 2
+    },
+    {
+     "section_id": "trending-now",
+     "position": 9
+    }
+   ]
+  },
+  {
+   "id": "265d5c31-fbc6-41da-8b7c-72f87c677fc0",
+   "slug": "switch-oled",
+   "title": "Nintendo Switch OLED Model",
+   "description": "7-inch vibrant OLED screen, wide adjustable stand, wired LAN port dock, 64GB internal storage.",
+   "highlights": [
+    "7-inch OLED screen with vivid colors",
+    "64GB internal storage + dock with LAN port"
+   ],
+   "category_id": "6cc06b0d-e9fb-4a4d-82f6-a329a1edd717",
+   "subcategory_id": "af17726a-454f-4064-8be5-d7a354448338",
+   "brand_id": "03c90e74-143f-43be-86dd-8a0ea9192174",
+   "images": [
+    {
+     "url": "/images/products/switch-oled.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/switch-oled-2.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/switch-oled-3.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.9,
+   "review_count": 2740,
+   "list_price": 351.64,
+   "status": "published",
+   "published_at": "2026-12-21T16:00:00.000Z",
+   "created_at": "2026-12-21T16:00:00.000Z",
+   "updated_at": "2026-12-21T16:00:00.000Z",
+   "offers": [
+    {
+     "id": "9ecd19ed-9c79-47b3-8b18-e2eb836a2a4f",
+     "retailer": "Target",
+     "price": 319.99,
+     "shipping": 0,
+     "total": 319.99,
+     "stock": "in_stock",
+     "delivery": "Pickup today",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Nintendo%20Switch%20OLED%20Model",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "a9b3b3cb-6863-4dec-815a-2cca34577066",
+     "retailer": "Best Buy",
+     "price": 329.99,
+     "shipping": 0,
+     "total": 329.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Nintendo%20Switch%20OLED%20Model",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "37d7523b-dc55-437f-82ec-8ef97aa6ff15",
+     "retailer": "Amazon",
+     "price": 339,
+     "shipping": 0,
+     "total": 339,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Nintendo%20Switch%20OLED%20Model",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "3fb54f13-0e26-49a9-850f-0dd9f8b42693",
+     "retailer": "Walmart",
+     "price": 339,
+     "shipping": 5.99,
+     "total": 344.99,
+     "stock": "in_stock",
+     "delivery": "2-3 days",
+     "affiliate_url": "https://www.walmart.com/search?q=Nintendo%20Switch%20OLED%20Model",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-sellers",
+     "position": 7
+    },
+    {
+     "section_id": "top-rated",
+     "position": 6
+    },
+    {
+     "section_id": "best-for-gamers",
+     "position": 3
+    },
+    {
+     "section_id": "editors-picks",
+     "position": 5
+    }
+   ]
+  },
+  {
+   "id": "79503047-b79a-4741-860a-4fe32d39ca16",
+   "slug": "bose-qc-ultra",
+   "title": "Bose QuietComfort Ultra Headphones",
+   "description": "Spatial Immersive Audio, world-class noise cancellation, 24-hour battery life.",
+   "highlights": [
+    "CustomTune sound calibration",
+    "24h battery + USB-C charging"
+   ],
+   "category_id": "14482b37-c698-4e25-84f0-8bee72f24d00",
+   "subcategory_id": "29cd5ab4-23a9-4e9d-84fa-2393f66e36c5",
+   "brand_id": "efb9cfe3-574f-49ea-88da-576c7163c101",
+   "images": [
+    {
+     "url": "/images/products/bose-qc-ultra.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/bose-qc-ultra-2.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/bose-qc-ultra-3.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.8,
+   "review_count": 890,
+   "list_price": 427.27,
+   "status": "published",
+   "published_at": "2026-12-21T04:00:00.000Z",
+   "created_at": "2026-12-21T04:00:00.000Z",
+   "updated_at": "2026-12-21T04:00:00.000Z",
+   "offers": [
+    {
+     "id": "5ce0d95c-7341-4164-8b68-640027a270e2",
+     "retailer": "Amazon",
+     "price": 329,
+     "shipping": 0,
+     "total": 329,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Bose%20QuietComfort%20Ultra%20Headphones",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "a689518b-70be-494b-8b85-4bbefc5145a8",
+     "retailer": "Best Buy",
+     "price": 349,
+     "shipping": 0,
+     "total": 349,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Bose%20QuietComfort%20Ultra%20Headphones",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "707fd3cc-fab0-4c36-87a0-56498cefffe1",
+     "retailer": "Target",
+     "price": 359,
+     "shipping": 0,
+     "total": 359,
+     "stock": "in_stock",
+     "delivery": "2 days",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Bose%20QuietComfort%20Ultra%20Headphones",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "62c89a67-da37-470e-895f-7e5952e7c59a",
+     "retailer": "Walmart",
+     "price": 359,
+     "shipping": 5.99,
+     "total": 364.99,
+     "stock": "in_stock",
+     "delivery": "2-3 days",
+     "affiliate_url": "https://www.walmart.com/search?q=Bose%20QuietComfort%20Ultra%20Headphones",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-sellers",
+     "position": 6
+    },
+    {
+     "section_id": "best-deals",
+     "position": 6
+    },
+    {
+     "section_id": "top-rated",
+     "position": 4
+    },
+    {
+     "section_id": "editors-picks",
+     "position": 6
+    }
+   ]
+  },
+  {
+   "id": "14526322-0498-4078-8b9c-b9fb40439c67",
+   "slug": "airpods-max",
+   "title": "Apple AirPods Max (USB-C)",
+   "description": "Pro-level Active Noise Cancellation, Spatial Audio with dynamic head tracking, anodized aluminum cups.",
+   "highlights": [
+    "H1 chip + Computational Audio",
+    "20 hours listening with ANC enabled"
+   ],
+   "category_id": "14482b37-c698-4e25-84f0-8bee72f24d00",
+   "subcategory_id": "29cd5ab4-23a9-4e9d-84fa-2393f66e36c5",
+   "brand_id": "a2f22ebb-7d99-4162-8336-b20176d13c41",
+   "images": [
+    {
+     "url": "/images/products/airpods-max.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/airpods-max-2.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/airpods-max-3.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.7,
+   "review_count": 1120,
+   "list_price": 547.56,
+   "status": "published",
+   "published_at": "2026-12-20T16:00:00.000Z",
+   "created_at": "2026-12-20T16:00:00.000Z",
+   "updated_at": "2026-12-20T16:00:00.000Z",
+   "offers": [
+    {
+     "id": "002ba5ee-37fe-4d18-8150-738a1764edb5",
+     "retailer": "Target",
+     "price": 449,
+     "shipping": 0,
+     "total": 449,
+     "stock": "in_stock",
+     "delivery": "Pickup today",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Apple%20AirPods%20Max",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "324a7fa7-73ad-4a70-8e05-b0f0a79684f7",
+     "retailer": "Best Buy",
+     "price": 479,
+     "shipping": 0,
+     "total": 479,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Apple%20AirPods%20Max",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "a9662d0d-b7b5-48e5-8609-69e72028baee",
+     "retailer": "Amazon",
+     "price": 499,
+     "shipping": 0,
+     "total": 499,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Apple%20AirPods%20Max",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-deals",
+     "position": 9
+    },
+    {
+     "section_id": "trending-now",
+     "position": 3
+    }
+   ]
+  },
+  {
+   "id": "cb29a54b-28c3-42f3-8214-cd25b3b0082f",
+   "slug": "iphone-16-pro",
+   "title": "Apple iPhone 16 Pro 256GB",
+   "description": "6.3\" Super Retina XDR, A18 Pro chip, 48MP Fusion camera, unlocked 5G.",
+   "highlights": [
+    "Grade 5 titanium design",
+    "4K 120fps Dolby Vision video"
+   ],
+   "category_id": "6f3951df-af2d-466d-8142-c6879b6b694c",
+   "subcategory_id": "d49377ba-aca3-46e8-8553-02266f06e86b",
+   "brand_id": "a2f22ebb-7d99-4162-8336-b20176d13c41",
+   "images": [
+    {
+     "url": "/images/products/iphone-16-pro.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/iphone-16-pro-2.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/iphone-16-pro-3.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.9,
+   "review_count": 2150,
+   "list_price": 1097.8,
+   "status": "published",
+   "published_at": "2026-12-25T10:00:00.000Z",
+   "created_at": "2026-12-25T10:00:00.000Z",
+   "updated_at": "2026-12-25T10:00:00.000Z",
+   "offers": [
+    {
+     "id": "73b04f08-d69a-43be-800b-5ed2c7e10e83",
+     "retailer": "Target",
+     "price": 999,
+     "shipping": 0,
+     "total": 999,
+     "stock": "in_stock",
+     "delivery": "Pickup today",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Apple%20iPhone%2016%20Pro%20256GB",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "235c6d34-f454-4607-824e-d900893d2e76",
+     "retailer": "Best Buy",
+     "price": 1029,
+     "shipping": 0,
+     "total": 1029,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Apple%20iPhone%2016%20Pro%20256GB",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "2470d428-2d2f-4bd4-8f3a-8f8ab811d38b",
+     "retailer": "Amazon",
+     "price": 1049,
+     "shipping": 0,
+     "total": 1049,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Apple%20iPhone%2016%20Pro%20256GB",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-sellers",
+     "position": 3
+    },
+    {
+     "section_id": "top-rated",
+     "position": 2
+    },
+    {
+     "section_id": "best-for-gamers",
+     "position": 6
+    },
+    {
+     "section_id": "trending-now",
+     "position": 6
+    },
+    {
+     "section_id": "editors-picks",
+     "position": 8
+    }
+   ]
+  },
+  {
+   "id": "a46ba3ba-8256-4859-85b6-729e2ad5fb49",
+   "slug": "galaxy-s25",
+   "title": "Samsung Galaxy S25 256GB",
+   "description": "6.2\" Dynamic AMOLED 2X, Snapdragon 8 Elite, 50MP triple camera, unlocked 5G.",
+   "highlights": [
+    "120Hz adaptive AMOLED display",
+    "All-day battery with fast wireless charging"
+   ],
+   "category_id": "6f3951df-af2d-466d-8142-c6879b6b694c",
+   "subcategory_id": "d49377ba-aca3-46e8-8553-02266f06e86b",
+   "brand_id": "13d0bcd8-7c9c-4a21-8180-5e6624b26d81",
+   "images": [
+    {
+     "url": "/images/products/galaxy-s25.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/galaxy-s25-2.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.8,
+   "review_count": 980,
+   "list_price": 930.22,
+   "status": "published",
+   "published_at": "2026-12-19T16:00:00.000Z",
+   "created_at": "2026-12-19T16:00:00.000Z",
+   "updated_at": "2026-12-19T16:00:00.000Z",
+   "offers": [
+    {
+     "id": "5a19bbe5-2ec9-49dc-834b-64d39832452d",
+     "retailer": "Amazon",
+     "price": 799.99,
+     "shipping": 0,
+     "total": 799.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Samsung%20Galaxy%20S25%20256GB",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "93d61298-e64e-41f3-8179-493ddfb6b58d",
+     "retailer": "Best Buy",
+     "price": 819.99,
+     "shipping": 0,
+     "total": 819.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Samsung%20Galaxy%20S25%20256GB",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "d832472b-bbea-42c8-80c7-129135321cbf",
+     "retailer": "Walmart",
+     "price": 829,
+     "shipping": 5.99,
+     "total": 834.99,
+     "stock": "in_stock",
+     "delivery": "2-3 days",
+     "affiliate_url": "https://www.walmart.com/search?q=Samsung%20Galaxy%20S25%20256GB",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "2dead428-4a4b-47f5-823b-54e92ef1e3e6",
+     "retailer": "Target",
+     "price": 849.99,
+     "shipping": 0,
+     "total": 849.99,
+     "stock": "in_stock",
+     "delivery": "Pickup today",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Samsung%20Galaxy%20S25%20256GB",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-sellers",
+     "position": 8
+    },
+    {
+     "section_id": "top-rated",
+     "position": 8
+    },
+    {
+     "section_id": "best-for-gamers",
+     "position": 7
+    },
+    {
+     "section_id": "trending-now",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "id": "caa5ca18-3671-4f78-8806-a5c416cc973f",
+   "slug": "pixel-9-pro",
+   "title": "Google Pixel 9 Pro 128GB",
+   "description": "Super Actua 6.3\" display, Google Tensor G4, pro triple camera with 5x optical zoom.",
+   "highlights": [
+    "7 years of OS and security updates",
+    "Pro-grade telephoto & Super Res Zoom"
+   ],
+   "category_id": "6f3951df-af2d-466d-8142-c6879b6b694c",
+   "subcategory_id": "d49377ba-aca3-46e8-8553-02266f06e86b",
+   "brand_id": "fed386f4-e9e2-46c6-8933-f4106bb556d2",
+   "images": [
+    {
+     "url": "/images/products/pixel-9-pro.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/pixel-9-pro-2.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/pixel-9-pro-3.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.8,
+   "review_count": 760,
+   "list_price": 881.18,
+   "status": "published",
+   "published_at": "2026-12-19T04:00:00.000Z",
+   "created_at": "2026-12-19T04:00:00.000Z",
+   "updated_at": "2026-12-19T04:00:00.000Z",
+   "offers": [
+    {
+     "id": "17fc2ccb-bc72-40c5-8e9a-347c58660f1e",
+     "retailer": "Best Buy",
+     "price": 749,
+     "shipping": 0,
+     "total": 749,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Google%20Pixel%209%20Pro%20128GB",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "d74439bf-f2bf-42e0-88c5-da6ac3c97aeb",
+     "retailer": "Amazon",
+     "price": 769,
+     "shipping": 0,
+     "total": 769,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Google%20Pixel%209%20Pro%20128GB",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "0591327e-b5f3-4713-8abf-619dd4174e35",
+     "retailer": "Target",
+     "price": 799,
+     "shipping": 0,
+     "total": 799,
+     "stock": "in_stock",
+     "delivery": "2 days",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Google%20Pixel%209%20Pro%20128GB",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "trending-now",
+     "position": 2
+    },
+    {
+     "section_id": "editors-picks",
+     "position": 4
+    }
+   ]
+  },
+  {
+   "id": "de263a42-1d83-40af-8bfd-4476b31022e8",
+   "slug": "macbook-air-m3",
+   "title": "Apple MacBook Air 13-inch M3 (16GB / 256GB)",
+   "description": "Apple M3 chip, 13.6\" Liquid Retina display, 16GB unified memory, 18-hour battery.",
+   "highlights": [
+    "Silent fanless design",
+    "Dual external display support"
+   ],
+   "category_id": "157bfec4-5fb0-4dd1-8782-27e2174809f0",
+   "subcategory_id": "3506fca8-ceb2-4512-861d-0fbb0901b912",
+   "brand_id": "a2f22ebb-7d99-4162-8336-b20176d13c41",
+   "images": [
+    {
+     "url": "/images/products/macbook-air-m3.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/macbook-air-m3-2.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/macbook-air-m3-3.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.9,
+   "review_count": 1850,
+   "list_price": 1103.49,
+   "status": "published",
+   "published_at": "2026-12-24T16:00:00.000Z",
+   "created_at": "2026-12-24T16:00:00.000Z",
+   "updated_at": "2026-12-24T16:00:00.000Z",
+   "offers": [
+    {
+     "id": "7d3b3c7d-c92c-460c-8f3b-559f9d594dc0",
+     "retailer": "Best Buy",
+     "price": 949,
+     "shipping": 0,
+     "total": 949,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Apple%20MacBook%20Air%2013-inch%20M3",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "f5bff318-9c1c-4ada-81a3-78bbbcf945a0",
+     "retailer": "Amazon",
+     "price": 969,
+     "shipping": 0,
+     "total": 969,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Apple%20MacBook%20Air%2013-inch%20M3",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "c4125fec-add5-4081-8374-7a42b0ca53f5",
+     "retailer": "B&H Photo",
+     "price": 979,
+     "shipping": 0,
+     "total": 979,
+     "stock": "in_stock",
+     "delivery": "2 days",
+     "affiliate_url": "https://www.bhphotovideo.com/c/search?q=Apple%20MacBook%20Air%2013-inch%20M3",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "e1d926d7-64ba-4101-8828-7619f211f445",
+     "retailer": "Target",
+     "price": 999,
+     "shipping": 0,
+     "total": 999,
+     "stock": "in_stock",
+     "delivery": "2-3 days",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Apple%20MacBook%20Air%2013-inch%20M3",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-sellers",
+     "position": 4
+    },
+    {
+     "section_id": "best-deals",
+     "position": 4
+    },
+    {
+     "section_id": "top-rated",
+     "position": 3
+    },
+    {
+     "section_id": "editors-picks",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "id": "1e660dc1-8364-40bc-8f66-81eab12585be",
+   "slug": "galaxy-watch",
+   "title": "Samsung Galaxy Watch",
+   "description": "AMOLED always-on display, BioActive health & sleep sensor, dual-frequency GPS, 40-hour battery.",
+   "highlights": [
+    "Sapphire crystal glass & aluminum case",
+    "Body composition & sleep coaching"
+   ],
+   "category_id": "2cd09ffe-d6d2-41e7-8f42-7b8cae2d52b8",
+   "subcategory_id": "16d4faf3-2446-4feb-8159-7a886d0ae883",
+   "brand_id": "13d0bcd8-7c9c-4a21-8180-5e6624b26d81",
+   "images": [
+    {
+     "url": "/images/products/galaxy-watch.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/galaxy-watch-2.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/galaxy-watch-3.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.8,
+   "review_count": 640,
+   "list_price": 298.69,
+   "status": "published",
+   "published_at": "2026-12-25T01:00:00.000Z",
+   "created_at": "2026-12-25T01:00:00.000Z",
+   "updated_at": "2026-12-25T01:00:00.000Z",
+   "offers": [
+    {
+     "id": "5cf8c41f-8660-4eef-822d-faeaf4d75110",
+     "retailer": "Amazon",
+     "price": 229.99,
+     "shipping": 0,
+     "total": 229.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Samsung%20Galaxy%20Watch",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "3cbf0813-6682-4252-8fe0-d6d2309c3f4a",
+     "retailer": "Best Buy",
+     "price": 239.99,
+     "shipping": 0,
+     "total": 239.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Samsung%20Galaxy%20Watch",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "afd69ac0-8a4e-4df9-8cfe-3112de96c32e",
+     "retailer": "Walmart",
+     "price": 244,
+     "shipping": 5.99,
+     "total": 249.99,
+     "stock": "in_stock",
+     "delivery": "2-3 days",
+     "affiliate_url": "https://www.walmart.com/search?q=Samsung%20Galaxy%20Watch",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "99789cd0-aec8-4009-86e9-cf421e39cd7c",
+     "retailer": "Target",
+     "price": 259.99,
+     "shipping": 0,
+     "total": 259.99,
+     "stock": "in_stock",
+     "delivery": "Pickup today",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Samsung%20Galaxy%20Watch",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-deals",
+     "position": 1
+    },
+    {
+     "section_id": "top-rated",
+     "position": 9
+    },
+    {
+     "section_id": "trending-now",
+     "position": 4
+    },
+    {
+     "section_id": "editors-picks",
+     "position": 7
+    }
+   ]
+  },
+  {
+   "id": "61e7b8f4-25ee-4848-80a7-f3d8486cd2d9",
+   "slug": "nike-air-zoom",
+   "title": "Nike Air Zoom Pegasus",
+   "description": "Responsive Air Zoom cushioning, breathable engineered mesh upper, durable waffle rubber outsole.",
+   "highlights": [
+    "Dual Air Zoom units for daily miles",
+    "Lightweight breathable mesh"
+   ],
+   "category_id": "dfea0f7d-23d5-4517-898b-687e39f8f41e",
+   "subcategory_id": "f2a408c6-d6aa-4504-8a2b-d8154d4064cf",
+   "brand_id": "1ddf44f4-e841-417b-8d82-0b6714e6bfb8",
+   "images": [
+    {
+     "url": "/images/products/nike-air-zoom.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/nike-air-zoom-2.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.8,
+   "review_count": 910,
+   "list_price": 149.94,
+   "status": "published",
+   "published_at": "2026-12-17T16:00:00.000Z",
+   "created_at": "2026-12-17T16:00:00.000Z",
+   "updated_at": "2026-12-17T16:00:00.000Z",
+   "offers": [
+    {
+     "id": "b698a6ea-5270-45f3-8078-1eabed29f219",
+     "retailer": "Best Buy",
+     "price": 119.95,
+     "shipping": 0,
+     "total": 119.95,
+     "stock": "in_stock",
+     "delivery": "2 days",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Nike%20Air%20Zoom%20Pegasus",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "166dbf9d-c1fe-408f-816f-42975fc0f7d2",
+     "retailer": "Amazon",
+     "price": 124.95,
+     "shipping": 0,
+     "total": 124.95,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Nike%20Air%20Zoom%20Pegasus",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "5edd8145-9c95-4d3a-8b5b-183328dcd5ff",
+     "retailer": "Target",
+     "price": 129.95,
+     "shipping": 0,
+     "total": 129.95,
+     "stock": "in_stock",
+     "delivery": "2-3 days",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Nike%20Air%20Zoom%20Pegasus",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-sellers",
+     "position": 5
+    },
+    {
+     "section_id": "best-deals",
+     "position": 2
+    },
+    {
+     "section_id": "trending-now",
+     "position": 5
+    }
+   ]
+  },
+  {
+   "id": "1fcbb134-b45d-4799-872b-c983079ccf27",
+   "slug": "dyson-purifier",
+   "title": "Dyson Purifier Cool",
+   "description": "HEPA H13 filtration captures 99.97% of allergens and pollutants with quiet Air Multiplier projection.",
+   "highlights": [
+    "Fully sealed HEPA H13 filtration",
+    "Real-time air quality reporting"
+   ],
+   "category_id": "030ef51a-4b9c-42ed-8369-bde5101b0551",
+   "subcategory_id": "ab986149-783e-466c-8ad1-14d692ef9574",
+   "brand_id": "2958d1ae-e8f6-4e19-80e2-255dbd25e2b0",
+   "images": [
+    {
+     "url": "/images/products/dyson-purifier.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/dyson-purifier-2.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/dyson-purifier-3.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.8,
+   "review_count": 520,
+   "list_price": 529.4,
+   "status": "published",
+   "published_at": "2026-12-17T04:00:00.000Z",
+   "created_at": "2026-12-17T04:00:00.000Z",
+   "updated_at": "2026-12-17T04:00:00.000Z",
+   "offers": [
+    {
+     "id": "913f0d32-5c8a-4834-8474-8951517f6d9f",
+     "retailer": "Best Buy",
+     "price": 449.99,
+     "shipping": 0,
+     "total": 449.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Dyson%20Purifier%20Cool",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "c111b86f-bbb5-4b5e-85f7-e5aa59827ed1",
+     "retailer": "Amazon",
+     "price": 469,
+     "shipping": 0,
+     "total": 469,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Dyson%20Purifier%20Cool",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "8c7298b0-96fb-4127-81a8-580e3a8ce1bc",
+     "retailer": "Target",
+     "price": 479.99,
+     "shipping": 0,
+     "total": 479.99,
+     "stock": "in_stock",
+     "delivery": "2 days",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Dyson%20Purifier%20Cool",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-deals",
+     "position": 5
+    },
+    {
+     "section_id": "editors-picks",
+     "position": 3
+    }
+   ]
+  },
+  {
+   "id": "0866fc52-b17c-41a0-86d7-4a061cdd2759",
+   "slug": "gaming-headset",
+   "title": "HyperX Cloud III Gaming Headset",
+   "description": "53mm angled drivers, memory foam ear cushions, detachable noise-cancelling mic, multi-platform USB-C.",
+   "highlights": [
+    "DTS Headphone:X spatial audio",
+    "Up to 120 hours wireless battery"
+   ],
+   "category_id": "2cfc1a04-c12a-4ee7-8720-8c3d922239a0",
+   "subcategory_id": "73f690aa-e1ff-4c86-8858-9fd6987d7985",
+   "brand_id": "cd40d27b-c162-4ce2-8833-f8d3ab344717",
+   "images": [
+    {
+     "url": "/images/products/gaming-headset.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/gaming-headset-2.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/gaming-headset-3.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.8,
+   "review_count": 430,
+   "list_price": 109.74,
+   "status": "published",
+   "published_at": "2026-12-16T16:00:00.000Z",
+   "created_at": "2026-12-16T16:00:00.000Z",
+   "updated_at": "2026-12-16T16:00:00.000Z",
+   "offers": [
+    {
+     "id": "b019930d-ee42-4e5f-8b4b-5b070a231fd5",
+     "retailer": "Best Buy",
+     "price": 89.99,
+     "shipping": 0,
+     "total": 89.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=HyperX%20Cloud%20III%20Gaming%20Headset",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "83e1be24-4efc-45fd-8a32-e6b512921858",
+     "retailer": "Amazon",
+     "price": 94.99,
+     "shipping": 0,
+     "total": 94.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=HyperX%20Cloud%20III%20Gaming%20Headset",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "3c30037c-eb98-4526-8ec2-3373361c5051",
+     "retailer": "Walmart",
+     "price": 99,
+     "shipping": 0,
+     "total": 99,
+     "stock": "in_stock",
+     "delivery": "2 days",
+     "affiliate_url": "https://www.walmart.com/search?q=HyperX%20Cloud%20III%20Gaming%20Headset",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-for-gamers",
+     "position": 4
+    },
+    {
+     "section_id": "best-under-100",
+     "position": 6
+    }
+   ]
+  },
+  {
+   "id": "304c0531-cd8b-4301-8199-bc7ff39b0f3b",
+   "slug": "gaming-laptop",
+   "title": "ASUS ROG Zephyrus G14 Gaming Laptop",
+   "description": "14-inch 120Hz OLED display, Ryzen 9 processor, RTX 4060 GPU, 16GB RAM, 1TB NVMe SSD.",
+   "highlights": [
+    "CNC aluminum chassis at 1.5kg",
+    "120Hz ROG Nebula OLED panel"
+   ],
+   "category_id": "157bfec4-5fb0-4dd1-8782-27e2174809f0",
+   "subcategory_id": "a2d3a223-67b6-432c-8e4c-5d68ca545b4c",
+   "brand_id": "29745696-e398-471e-805b-6627a777e1d8",
+   "images": [
+    {
+     "url": "/images/products/gaming-laptop.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/gaming-laptop-2.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.8,
+   "review_count": 310,
+   "list_price": 1493.1,
+   "status": "published",
+   "published_at": "2026-12-16T04:00:00.000Z",
+   "created_at": "2026-12-16T04:00:00.000Z",
+   "updated_at": "2026-12-16T04:00:00.000Z",
+   "offers": [
+    {
+     "id": "b666e63d-ba3e-4d01-8b0e-37a425fd229b",
+     "retailer": "Best Buy",
+     "price": 1299,
+     "shipping": 0,
+     "total": 1299,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=ASUS%20ROG%20Zephyrus%20G14%20Gaming%20Laptop",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "a9bef11e-f15b-415f-8d5a-be9a79ddbaf9",
+     "retailer": "Amazon",
+     "price": 1349,
+     "shipping": 0,
+     "total": 1349,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=ASUS%20ROG%20Zephyrus%20G14%20Gaming%20Laptop",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-for-gamers",
+     "position": 5
+    }
+   ]
+  },
+  {
+   "id": "a8d7a52f-0dcc-40e9-8e10-2e221e9d53b3",
+   "slug": "sony-earbuds",
+   "title": "Sony WF-C700N Wireless Earbuds",
+   "description": "Digital noise cancelling, IPX4 splash resistance, multipoint Bluetooth, up to 15 hours total battery.",
+   "highlights": [
+    "Compact pocket-sized charging case",
+    "Clear hands-free calling"
+   ],
+   "category_id": "14482b37-c698-4e25-84f0-8bee72f24d00",
+   "subcategory_id": "d4709e15-9556-41d6-889c-b8063cd84300",
+   "brand_id": "e7cd3201-b438-4ce1-8b9a-9ad329b0111b",
+   "images": [
+    {
+     "url": "/images/products/sony-earbuds.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/sony-earbuds-2.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/sony-earbuds-3.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.7,
+   "review_count": 780,
+   "list_price": 99.99,
+   "status": "published",
+   "published_at": "2026-12-15T16:00:00.000Z",
+   "created_at": "2026-12-15T16:00:00.000Z",
+   "updated_at": "2026-12-15T16:00:00.000Z",
+   "offers": [
+    {
+     "id": "cf4dce33-7a8c-4109-8fd1-38011f7ff314",
+     "retailer": "Amazon",
+     "price": 79.99,
+     "shipping": 0,
+     "total": 79.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Sony%20WF-C700N%20Wireless%20Earbuds",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "7f5028d5-0d25-428f-8b8b-b8a38c5a950d",
+     "retailer": "Best Buy",
+     "price": 84.99,
+     "shipping": 0,
+     "total": 84.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Sony%20WF-C700N%20Wireless%20Earbuds",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "643891f5-a0d6-4ad2-825b-0e03cf1dc43c",
+     "retailer": "Target",
+     "price": 89.99,
+     "shipping": 0,
+     "total": 89.99,
+     "stock": "in_stock",
+     "delivery": "2 days",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Sony%20WF-C700N%20Wireless%20Earbuds",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-sellers",
+     "position": 9
+    },
+    {
+     "section_id": "best-deals",
+     "position": 8
+    },
+    {
+     "section_id": "trending-now",
+     "position": 8
+    },
+    {
+     "section_id": "best-under-100",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "id": "1787f352-ccde-4bc1-8be3-9d639f5862eb",
+   "slug": "smart-speaker",
+   "title": "Compact Smart Speaker (Wi-Fi)",
+   "description": "Room-filling 360-degree acoustic tuning, Wi-Fi and Bluetooth streaming, built-in voice assistant.",
+   "highlights": [
+    "Multi-room audio sync",
+    "Far-field microphone array"
+   ],
+   "category_id": "c9e9cf5e-86e6-4dd9-8b7c-f26d5e5fc5df",
+   "subcategory_id": "5856f58f-096d-4cac-8092-72e49fa747c1",
+   "brand_id": "efb9cfe3-574f-49ea-88da-576c7163c101",
+   "images": [
+    {
+     "url": "/images/products/smart-speaker.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/smart-speaker-2.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.7,
+   "review_count": 460,
+   "list_price": 104.71,
+   "status": "published",
+   "published_at": "2026-12-15T04:00:00.000Z",
+   "created_at": "2026-12-15T04:00:00.000Z",
+   "updated_at": "2026-12-15T04:00:00.000Z",
+   "offers": [
+    {
+     "id": "3ba96937-30b7-42a4-80c9-24da93e3d5e8",
+     "retailer": "Target",
+     "price": 89,
+     "shipping": 0,
+     "total": 89,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Compact%20Smart%20Speaker",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "73c53da6-1bfb-405c-8ba2-d4df6c68a639",
+     "retailer": "Amazon",
+     "price": 92,
+     "shipping": 0,
+     "total": 92,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Compact%20Smart%20Speaker",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "b6acdb90-c493-4eee-839e-b1ae6317f7c2",
+     "retailer": "Best Buy",
+     "price": 99,
+     "shipping": 0,
+     "total": 99,
+     "stock": "in_stock",
+     "delivery": "2 days",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Compact%20Smart%20Speaker",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-under-100",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "id": "0f3542e0-9132-4620-82a8-f2433baf4480",
+   "slug": "case-charger-bundle",
+   "title": "MagSafe Case + 30W Charger Bundle",
+   "description": "Slim magnetic protective case paired with a compact 30W USB-C GaN fast charger and braided cable.",
+   "highlights": [
+    "Fast-charges 0–50% in 25 min",
+    "Strong magnetic alignment"
+   ],
+   "category_id": "6f3951df-af2d-466d-8142-c6879b6b694c",
+   "subcategory_id": "07d6e454-e2e9-4a42-8f72-e67c2bac2c50",
+   "brand_id": "a2f22ebb-7d99-4162-8336-b20176d13c41",
+   "images": [
+    {
+     "url": "/images/products/case-charger-bundle.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/case-charger-bundle-2.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.8,
+   "review_count": 390,
+   "list_price": 60.18,
+   "status": "published",
+   "published_at": "2026-12-14T16:00:00.000Z",
+   "created_at": "2026-12-14T16:00:00.000Z",
+   "updated_at": "2026-12-14T16:00:00.000Z",
+   "offers": [
+    {
+     "id": "324f7107-4395-4bbc-8b16-5183d26789d0",
+     "retailer": "Amazon",
+     "price": 49.95,
+     "shipping": 0,
+     "total": 49.95,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=MagSafe%20Case%20%2B%2030W%20Charger%20Bundle",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "7c4e57d6-aebc-4798-80d5-af660e86222b",
+     "retailer": "Target",
+     "price": 54.99,
+     "shipping": 0,
+     "total": 54.99,
+     "stock": "in_stock",
+     "delivery": "2 days",
+     "affiliate_url": "https://www.target.com/s?searchTerm=MagSafe%20Case%20%2B%2030W%20Charger%20Bundle",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-under-100",
+     "position": 3
+    }
+   ]
+  },
+  {
+   "id": "463bd4af-6854-4cdf-8f42-75bb959d2171",
+   "slug": "fitness-band",
+   "title": "Samsung Galaxy Fit 3 Fitness Band",
+   "description": "1.6-inch AMOLED display, 13-day battery life, 100+ workout modes, sleep and heart-rate tracking.",
+   "highlights": [
+    "Up to 13 days on a single charge",
+    "5ATM water resistance"
+   ],
+   "category_id": "2cd09ffe-d6d2-41e7-8f42-7b8cae2d52b8",
+   "subcategory_id": "ce9fed05-1dbc-4b1b-8787-a7a76a950400",
+   "brand_id": "13d0bcd8-7c9c-4a21-8180-5e6624b26d81",
+   "images": [
+    {
+     "url": "/images/products/fitness-band.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/fitness-band-2.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/fitness-band-3.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.7,
+   "review_count": 510,
+   "list_price": 79.99,
+   "status": "published",
+   "published_at": "2026-12-14T04:00:00.000Z",
+   "created_at": "2026-12-14T04:00:00.000Z",
+   "updated_at": "2026-12-14T04:00:00.000Z",
+   "offers": [
+    {
+     "id": "ecc0646f-95da-40a6-836f-84bccfb52101",
+     "retailer": "Walmart",
+     "price": 59.99,
+     "shipping": 0,
+     "total": 59.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.walmart.com/search?q=Samsung%20Galaxy%20Fit%203%20Fitness%20Band",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "a4114e9c-6304-4142-85c0-5230f6d6ad96",
+     "retailer": "Amazon",
+     "price": 62.99,
+     "shipping": 0,
+     "total": 62.99,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Samsung%20Galaxy%20Fit%203%20Fitness%20Band",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "1b3d9444-1cab-4f6b-8b80-9853533b4230",
+     "retailer": "Best Buy",
+     "price": 64.99,
+     "shipping": 0,
+     "total": 64.99,
+     "stock": "in_stock",
+     "delivery": "2 days",
+     "affiliate_url": "https://www.bestbuy.com/site/searchpage.jsp?st=Samsung%20Galaxy%20Fit%203%20Fitness%20Band",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-deals",
+     "position": 7
+    },
+    {
+     "section_id": "best-under-100",
+     "position": 4
+    }
+   ]
+  },
+  {
+   "id": "66134f81-94bd-4eb5-8320-cf4ff806b08d",
+   "slug": "sneakers-budget",
+   "title": "Adidas Ultrabounce Running Sneakers",
+   "description": "Lightweight Bounce cushioning midsole, breathable textile upper, high-traction rubber outsole.",
+   "highlights": [
+    "Springy Bounce cushioning",
+    "50%+ recycled upper content"
+   ],
+   "category_id": "dfea0f7d-23d5-4517-898b-687e39f8f41e",
+   "subcategory_id": "f2a408c6-d6aa-4504-8a2b-d8154d4064cf",
+   "brand_id": "8e68f565-814f-459c-84a1-d4ec7de4dcb0",
+   "images": [
+    {
+     "url": "/images/products/sneakers-budget.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/sneakers-budget-2.webp",
+     "public_id": null
+    },
+    {
+     "url": "/images/products/sneakers-budget-3.webp",
+     "public_id": null
+    }
+   ],
+   "rating": 4.7,
+   "review_count": 340,
+   "list_price": 120.42,
+   "status": "published",
+   "published_at": "2026-12-13T16:00:00.000Z",
+   "created_at": "2026-12-13T16:00:00.000Z",
+   "updated_at": "2026-12-13T16:00:00.000Z",
+   "offers": [
+    {
+     "id": "7f14867d-fd0d-46af-852f-0c1511938125",
+     "retailer": "Target",
+     "price": 99.95,
+     "shipping": 0,
+     "total": 99.95,
+     "stock": "in_stock",
+     "delivery": "2 days",
+     "affiliate_url": "https://www.target.com/s?searchTerm=Adidas%20Ultrabounce%20Running%20Sneakers",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    },
+    {
+     "id": "6683ad14-2247-4365-80a7-776f842470f9",
+     "retailer": "Amazon",
+     "price": 104.95,
+     "shipping": 0,
+     "total": 104.95,
+     "stock": "in_stock",
+     "delivery": "Tomorrow",
+     "affiliate_url": "https://www.amazon.com/s?k=Adidas%20Ultrabounce%20Running%20Sneakers",
+     "last_checked": "2026-12-26T04:00:00.000Z"
+    }
+   ],
+   "sections": [
+    {
+     "section_id": "best-under-100",
+     "position": 5
+    }
+   ]
+  }
+ ]
+}

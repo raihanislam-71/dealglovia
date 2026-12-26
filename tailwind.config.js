@@ -1,0 +1,96 @@
+import forms from '@tailwindcss/forms';
+
+/** Light and dark values are in src/index.css. */
+const token = (name) => `rgb(var(--${name}) / <alpha-value>)`;
+
+/** Design tokens copied from the Stitch design system. @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
+  darkMode: 'class',
+  plugins: [forms],
+theme: {
+    extend: {
+      colors: {
+        'teal-green': '#0E9F6E',
+        'teal-deep': token('teal-deep'),
+        'teal-tint': '#E6F7F1',
+        'ink-navy': '#0F1B2D',
+        'success': token('success'),
+        'warning': token('warning'),
+        'error': token('error'),
+        'light-primary': token('primary'),
+        'light-on-primary': token('on-primary'),
+        'light-primary-container': token('primary-container'),
+        'light-on-primary-container': token('on-primary-container'),
+        'light-secondary': token('secondary'),
+        'light-on-secondary': token('on-secondary'),
+        'light-surface': token('surface'),
+        'light-surface-bright': token('surface-bright'),
+        'light-surface-container-low': token('surface-container-low'),
+        'light-surface-container': token('surface-container'),
+        'light-on-surface': token('on-surface'),
+        'light-on-surface-variant': token('on-surface-variant'),
+        'light-outline': token('outline'),
+        'light-outline-variant': token('outline-variant'),
+        purple: { 50: token('purple-50'), 100: token('purple-100'), 200: token('purple-200'), 600: token('purple-600'), 800: token('purple-800') },
+        orange: { 50: token('orange-50'), 100: token('orange-100'), 300: token('orange-300'), 600: token('orange-600'), 800: token('orange-800') },
+        red: { 50: token('red-50'), 200: token('red-200'), 700: token('red-700') },
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};

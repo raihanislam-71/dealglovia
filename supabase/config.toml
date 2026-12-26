@@ -1,0 +1,7 @@
+# Both functions check the caller themselves by asking the database is_admin()
+# with the caller's token, so the gateway's separate JWT check is not needed.
+[functions.admin-images]
+verify_jwt = false
+
+[functions.fetch-product]
+verify_jwt = false

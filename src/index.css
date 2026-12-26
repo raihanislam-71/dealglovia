@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --teal-deep: 0 108 73; /* #006C49 */
+    --success: 12 131 91; /* #0C835B */
+    --warning: 173 95 5; /* #AD5F05 */
+    --error: 220 38 38; /* #DC2626 */
+    --primary: 0 108 73; /* #006C49 */
+    --on-primary: 255 255 255; /* #FFFFFF */
+    --primary-container: 230 247 241; /* #E6F7F1 */
+    --on-primary-container: 0 33 19; /* #002113 */
+    --secondary: 15 27 45; /* #0F1B2D */
+    --on-secondary: 255 255 255; /* #FFFFFF */
+    --surface: 247 249 252; /* #F7F9FC */
+    --surface-bright: 255 255 255; /* #FFFFFF */
+    --surface-container-low: 241 245 249; /* #F1F5F9 */
+    --surface-container: 232 238 245; /* #E8EEF5 */
+    --on-surface: 15 27 45; /* #0F1B2D */
+    --on-surface-variant: 60 71 91; /* #3C475B */
+    --outline: 108 119 141; /* #6C778D */
+    --outline-variant: 220 228 239; /* #DCE4EF */
+    --purple-50: 250 245 255; /* #FAF5FF */
+    --purple-100: 243 232 255; /* #F3E8FF */
+    --purple-200: 233 213 255; /* #E9D5FF */
+    --purple-600: 147 51 234; /* #9333EA */
+    --purple-800: 107 33 168; /* #6B21A8 */
+    --orange-50: 255 247 237; /* #FFF7ED */
+    --orange-100: 255 237 213; /* #FFEDD5 */
+    --orange-300: 253 186 116; /* #FDBA74 */
+    --orange-600: 234 88 12; /* #EA580C */
+    --orange-800: 154 52 18; /* #9A3412 */
+    --red-50: 254 242 242; /* #FEF2F2 */
+    --red-200: 254 202 202; /* #FECACA */
+    --red-700: 185 28 28; /* #B91C1C */
+  }
+  .dark {
+    color-scheme: dark;
+    --teal-deep: 52 211 153; /* #34D399 */
+    --success: 52 211 153; /* #34D399 */
+    --warning: 251 191 36; /* #FBBF24 */
+    --error: 248 113 113; /* #F87171 */
+    --primary: 52 211 153; /* #34D399 */
+    --on-primary: 0 40 26; /* #00281A */
+    --primary-container: 15 58 44; /* #0F3A2C */
+    --on-primary-container: 183 240 214; /* #B7F0D6 */
+    --secondary: 42 57 80; /* #2A3950 */
+    --on-secondary: 255 255 255; /* #FFFFFF */
+    --surface: 11 18 32; /* #0B1220 */
+    --surface-bright: 20 30 46; /* #141E2E */
+    --surface-container-low: 26 38 55; /* #1A2637 */
+    --surface-container: 34 48 70; /* #223046 */
+    --on-surface: 232 238 245; /* #E8EEF5 */
+    --on-surface-variant: 169 182 200; /* #A9B6C8 */
+    --outline: 131 145 166; /* #8391A6 */
+    --outline-variant: 42 56 77; /* #2A384D */
+    --purple-50: 42 31 71; /* #2A1F47 */
+    --purple-100: 53 39 90; /* #35275A */
+    --purple-200: 75 58 122; /* #4B3A7A */
+    --purple-600: 139 92 246; /* #8B5CF6 */
+    --purple-800: 216 204 255; /* #D8CCFF */
+    --orange-50: 51 33 15; /* #33210F */
+    --orange-100: 67 41 15; /* #43290F */
+    --orange-300: 138 90 30; /* #8A5A1E */
+    --orange-600: 251 146 60; /* #FB923C */
+    --orange-800: 253 186 116; /* #FDBA74 */
+    --red-50: 58 26 30; /* #3A1A1E */
+    --red-200: 127 48 56; /* #7F3038 */
+    --red-700: 239 68 68; /* #EF4444 */
+  }
+  body {
+    @apply bg-light-surface text-light-on-surface font-body antialiased;
+  }
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-light-primary;
+  }
+  .dark :is([type="checkbox"], [type="radio"]):not(:checked) {
+    @apply bg-light-surface border-light-outline;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary hover:bg-teal-green transition-colors duration-state-change font-label text-label-lg disabled:opacity-60 disabled:pointer-events-none;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-DEFAULT bg-light-surface-bright border border-light-outline-variant hover:border-light-primary font-label text-label-md text-light-on-surface transition-colors duration-state-change disabled:opacity-60 disabled:pointer-events-none;
+  }
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-DEFAULT border border-red-200 bg-light-surface-bright text-error hover:bg-red-50 font-label text-label-md transition-colors disabled:opacity-60 disabled:pointer-events-none;
+  }
+  .card {
+    @apply bg-light-surface-bright rounded-xl border border-light-outline-variant shadow-[0_4px_20px_rgba(15,27,45,0.04)];
+  }
+  .field {
+    @apply w-full px-4 py-2.5 rounded-DEFAULT bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary;
+  }
+  .chip {
+    @apply inline-flex items-center px-3 py-1 rounded-full bg-light-surface border border-light-outline-variant font-label text-label-md text-light-on-surface hover:border-light-primary transition-colors;
+  }
+  .page {
+    @apply w-full max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-8;
+  }
+  /* Until the icon font arrives an icon is its long name in plain text: keep it one icon wide. */
+  .material-symbols-outlined {
+    width: 1em;
+    overflow: hidden;
+  }
+  /* Product photos have light backgrounds: in dark mode they sit on a light tile. */
+  .picture {
+    @apply object-contain mix-blend-multiply;
+  }
+  .dark .picture {
+    background: #fff;
+    mix-blend-mode: normal;
+  }
+  .dark .picture-tile {
+    background: #edf0f4;
+  }
+  .dark .picture-tile .picture {
+    background: none;
+    mix-blend-mode: multiply;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Two sliders on one track: only the thumbs take the pointer. */
+  .dual-range {
+    -webkit-appearance: none;
+    appearance: none;
+    pointer-events: none;
+    background: transparent;
+  }
+  .dual-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    pointer-events: auto;
+    width: 18px;
+    height: 18px;
+    border-radius: 9999px;
+    background: #0e9f6e;
+    border: 2.5px solid #fff;
+    box-shadow: 0 1px 4px rgba(15, 27, 45, 0.25);
+    cursor: pointer;
+  }
+  .dual-range::-moz-range-thumb {
+    pointer-events: auto;
+    width: 14px;
+    height: 14px;
+    border-radius: 9999px;
+    background: #0e9f6e;
+    border: 2.5px solid #fff;
+    box-shadow: 0 1px 4px rgba(15, 27, 45, 0.25);
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
